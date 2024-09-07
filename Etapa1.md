@@ -6,4 +6,4 @@ En este notebook se incluye: Entendimiento y preparación de los datos, modelado
 
 - [Documento del Proyecto (Entendimiento del negocio y enfoque analítico, Trabajo en equipo y Mapa de actores)](https://github.com/JohnSuarez20/ProyectosBI-G10/blob/956e884324b5967906480b703a61ac7557b57991/Proyecto1/Etapa%201/Documentacion/Generalidades%20Mapa%20de%20Actores%20y%20Trabajo%20en%20equipo.pdf)
 
-- [xlsx (Excel) resultado posterior a la aplicación del algoritmo sobre los datos de prueba compartidos]()
+- [xlsx (Excel) resultado posterior a la aplicación del algoritmo sobre los datos de prueba compartidos](https://github.com/JohnSuarez20/ProyectosBI-G10/blob/main/Proyecto1/Etapa%201/particion_prueba_estudiantes.xlsx)

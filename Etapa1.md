@@ -8,4 +8,4 @@ En este notebook se incluye: Entendimiento y preparación de los datos, modelado
 
 - [xlsx (Excel) resultado posterior a la aplicación del algoritmo sobre los datos de prueba compartidos](https://github.com/JohnSuarez20/ProyectosBI-G10/blob/main/Proyecto1/Etapa%201/particion_prueba_estudiantes.xlsx)
 
-- [xlsx (Excel) resultado posterior al procesamiento de los datos y análisis de calidad de los mismos](https://github.com/JohnSuarez20/ProyectosBI-G10/blob/main/Proyecto1/Etapa%201/particion_prueba_estudiantes.xlsx)
+- [xlsx (Excel) resultado posterior al procesamiento de los datos y análisis de calidad de los mismos](https://github.com/JohnSuarez20/ProyectosBI-G10/blob/main/Proyecto1/Etapa%201/datos_procesados.xlsx)

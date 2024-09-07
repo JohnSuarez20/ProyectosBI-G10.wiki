@@ -4,4 +4,4 @@ Integrantes:
 * Andrés Pérez 
 * Juana Morales
 ## Proyecto 1
-- [Etapa 1](./Etapa 1)
+- [Etapa 1](./Etapa1)

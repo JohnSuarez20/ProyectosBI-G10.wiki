@@ -5,3 +5,4 @@ Integrantes:
 * Juana Morales
 ## Proyecto 1
 - [Etapa 1](./Etapa1)
+- [Etapa 2](./Etapa 2)

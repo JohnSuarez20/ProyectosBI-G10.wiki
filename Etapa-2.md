@@ -1,1 +1,3 @@
-- [Etapa 2](https://github.com/JohnSuarez20/Proyecto1-Entrega2_BI)
+- [API y aplicación desarrollada](https://github.com/JohnSuarez20/Proyecto1-Entrega2_BI)
+- [Justificación de aplicación y trabajo en equipo)[data/DocEtapa2.docx]
+- [Datos resultado de etapa de entendimiento y procesamiento de datos)[data/datos_procesados (1).xlsx]

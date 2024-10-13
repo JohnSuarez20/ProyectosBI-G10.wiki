@@ -1,3 +1,3 @@
 - [API y aplicación desarrollada](https://github.com/JohnSuarez20/Proyecto1-Entrega2_BI)
-- [Justificación de aplicación y trabajo en equipo](https://github.com/JohnSuarez20/Proyecto1-Entrega2_BI/blob/main/data/DocEtapa2.docx)
+- [Justificación de aplicación y trabajo en equipo](https://github.com/JohnSuarez20/Proyecto1-Entrega2_BI/blob/main/data/DocEtapa2.pdf)
 - [Datos resultado de etapa de entendimiento y procesamiento de datos](https://github.com/JohnSuarez20/Proyecto1-Entrega2_BI/blob/main/data/datos_procesados%20(1).xlsx)
